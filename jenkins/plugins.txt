@@ -1,0 +1,10 @@
+pipeline
+git
+github-branch-source
+docker-workflow
+credentials-binding
+pipeline-utility-steps
+sonar
+blueocean
+ssh-slaves
+workflow-aggregator
